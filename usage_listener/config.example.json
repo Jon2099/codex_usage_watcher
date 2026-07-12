@@ -1,0 +1,6 @@
+{
+  "udp": {
+    "enabled": true,
+    "app_key": "base64url:构建时自动生成的32字节随机Base64URL密钥"
+  }
+}
